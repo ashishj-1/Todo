@@ -1,0 +1,13 @@
+.todo-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  background: #f9fbfe;
+  border-radius: 10px;
+  box-shadow: 0 1px 8px rgba(40,60,90,0.03);
+  min-height: 44px;
+  overflow: hidden;
+}
+.todo-list > li:not(:last-child) {
+  border-bottom: 1px solid #f0f2f7;
+}

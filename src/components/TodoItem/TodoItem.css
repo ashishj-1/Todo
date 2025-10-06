@@ -1,0 +1,52 @@
+.todo-item {
+  display: flex;
+  align-items: center;
+  padding: 14px 18px;
+  gap: 10px;
+}
+
+.todo-edit-input {
+  padding: 7px 10px;
+  font-size: 1rem;
+  border-radius: 5px;
+  border: 1px solid #e3e6ed;
+  outline: none;
+}
+.todo-edit-input:focus {
+  border-color: #4f8cff;
+}
+
+.todo-text {
+  flex: 1;
+  font-size: 1.10rem;
+  color: #222;
+}
+
+.todo-btn {
+  padding: 6px 20px;
+  font-size: 1rem;
+  background: linear-gradient(90deg, #4f8cff 0%, #235ccc 100%);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  box-shadow: 0 2px 4px rgba(35,92,204,0.08);
+  transition: background 0.17s, box-shadow 0.17s, transform 0.12s;
+}
+
+.todo-btn:hover,
+.todo-btn:focus {
+  background: linear-gradient(90deg, #235ccc 0%, #1c3975 100%);
+  box-shadow: 0 4px 15px rgba(35,92,204,0.14);
+  transform: scale(1.04);
+  outline: none;
+}
+
+.todo-btn:last-child {
+  background: linear-gradient(90deg, #fb4363 0%, #a42d62 100%);
+}
+
+.todo-btn:last-child:hover,
+.todo-btn:last-child:focus {
+  background: linear-gradient(90deg, #d03047 0%, #67214d 100%);
+}
